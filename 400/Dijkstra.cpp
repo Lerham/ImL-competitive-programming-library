@@ -6,10 +6,10 @@ using namespace std;
 
 using ll = long long;
 
-// Source: https://github.com/Lerham/ImL-competitive-programming-library/blob/39ddc0957ddf60ecc625564c55c1d7e568b1a8d7/400/Dijkstra.cpp
+// Source: https://github.com/Lerham/ImL-competitive-programming-library/blob/main/400/Dijkstra.cpp
 // ======== dikstra 法 ========
 vector<ll> dijkstra(
-    const vector<vector<pair<ll, ll>>>& G,
+    const vector<vector<pair<int, ll>>>& G,
     int start
 )
 {
@@ -34,8 +34,7 @@ vector<ll> dijkstra(
     while (Q.empty() == false)
     {
         // ========== 侵入時の処理 ==========
-        ll p = Q.top(); 
-        ll cur_cost = p.first;
+        auto p = Q.top();
         ll pos = p.second;
         Q.pop();
 
@@ -90,4 +89,5 @@ int main()
     {
         cout << cur[i] << endl;
     }
+    return 0;
 }
