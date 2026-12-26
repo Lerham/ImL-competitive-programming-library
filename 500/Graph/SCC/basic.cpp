@@ -1,4 +1,4 @@
-// Source: https://github.com/Lerham/ImL-competitive-programming-library/blob/main/500/Graph/SCC/basic.cpp
+// Source: https://github.com/Lerham/ImL-competitive-programming-library/blob/bfa1b1119a3d3a44450855dbcb9c7ba08e256d15/500/Graph/SCC/basic.cpp
 // SCC (Strongly Connected Components) - Kosaraju, 1-indexed
 // 有向グラフを「互いに行き来できる頂点」の成分へ分解する。
 // build() 後、component(v) で頂点 v の成分番号、groups() で各成分の頂点一覧を得る。

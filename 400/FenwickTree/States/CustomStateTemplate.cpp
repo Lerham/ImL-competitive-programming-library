@@ -1,4 +1,4 @@
-// Source: https://github.com/Lerham/ImL-competitive-programming-library/blob/main/400/FenwickTree/States/CustomStateTemplate.cpp
+// Source: https://github.com/Lerham/ImL-competitive-programming-library/blob/bfa1b1119a3d3a44450855dbcb9c7ba08e256d15/400/FenwickTree/States/CustomStateTemplate.cpp
 // Edit only this struct for a custom commutative group.
 // Example: bitwise OR cannot be used because it has no inverse,
 // so range queries [l, r) are impossible with an ordinary Fenwick Tree.

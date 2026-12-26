@@ -1,4 +1,4 @@
-// Source: https://github.com/Lerham/ImL-competitive-programming-library/blob/main/400/FenwickTree/FenwickTree.cpp
+// Source: https://github.com/Lerham/ImL-competitive-programming-library/blob/bfa1b1119a3d3a44450855dbcb9c7ba08e256d15/400/FenwickTree/FenwickTree.cpp
 // State must define:
 //   using T = ...;
 //   static T e();

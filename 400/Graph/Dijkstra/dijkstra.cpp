@@ -1,4 +1,4 @@
-// Source: https://github.com/Lerham/ImL-competitive-programming-library/blob/main/400/Graph/Dijkstra/dijkstra.cpp
+// Source: https://github.com/Lerham/ImL-competitive-programming-library/blob/bfa1b1119a3d3a44450855dbcb9c7ba08e256d15/400/Graph/Dijkstra/dijkstra.cpp
 #include <bits/stdc++.h>
 #include <set>
 #define rep(i, n) for (int i = 0; i < N; i++)

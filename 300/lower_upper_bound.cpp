@@ -1,4 +1,4 @@
-// Source: https://github.com/Lerham/ImL-competitive-programming-library/blob/main/300/lower_upper_bound.cpp
+// Source: https://github.com/Lerham/ImL-competitive-programming-library/blob/bfa1b1119a3d3a44450855dbcb9c7ba08e256d15/300/lower_upper_bound.cpp
 // 000/starter.cpp を前提とする。詳しい使い方は lower_upper_bound.md を参照。
 // x[1] ... x[N] が昇順、x[0] はダミー、x.size() == N + 1。
 // 配列は空でもよい（その場合 x.size() == 1）。
