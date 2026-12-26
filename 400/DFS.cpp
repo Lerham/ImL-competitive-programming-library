@@ -1,4 +1,4 @@
-// Source: https://github.com/Lerham/ImL-competitive-programming-library/blob/39ddc0957ddf60ecc625564c55c1d7e568b1a8d7/400/DFS.cpp
+// Source: https://github.com/Lerham/ImL-competitive-programming-library/blob/5f98951ac611faa849d210a2ba1435cbc9ab155d/400/DFS.cpp
 int N, M;
 vector<bool> visited(200009);
 vector<int> dfs_depth(200009);  // 0 は未訪問、2引数版が深度を保存

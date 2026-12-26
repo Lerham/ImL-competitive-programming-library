@@ -1,4 +1,4 @@
-// Source: https://github.com/Lerham/ImL-competitive-programming-library/blob/a301341391ed4790fc83b7a33b93db654affb711/400/BFS.cpp
+// Source: https://github.com/Lerham/ImL-competitive-programming-library/blob/5f98951ac611faa849d210a2ba1435cbc9ab155d/400/BFS.cpp
 #include <bits/stdc++.h>
 using namespace std;
 #include <atcoder/all>

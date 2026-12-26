@@ -1,4 +1,4 @@
-// Source: https://github.com/Lerham/ImL-competitive-programming-library/blob/main/400/prefix_sum_2d.cpp
+// Source: https://github.com/Lerham/ImL-competitive-programming-library/blob/5f98951ac611faa849d210a2ba1435cbc9ab155d/400/prefix_sum_2d.cpp
 #include <bits/stdc++.h>
 using namespace std;
 
