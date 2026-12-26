@@ -59,6 +59,56 @@ vector<int> dist_bfs(int N, const vector<vector<pair<int, int>>>& G,
     return dist;
 }
 
+// 初期頂点を全て距離0として投入する。同じ頂点が複数回あっても1回のみ。
+// starts の要素は 1..N が前提。空なら全頂点に -1。O(N+M+|starts|)。
+vector<int> dist_bfs_multi(int N, const Graph& G, const vector<int>& starts) {
+    vector<int> dist(N + 1, -1);
+    queue<int> Q;
+    for (int s : starts) {
+        if (dist[s] != -1) continue;
+        dist[s] = 0;
+        Q.push(s);
+    }
+    while (!Q.empty()) {
+        int pos = Q.front(); Q.pop();
+        for (int to : G[pos]) {
+            if (dist[to] != -1) continue;
+            dist[to] = dist[pos] + 1;
+            Q.push(to);
+        }
+    }
+    return dist;
+}
+
+// マス目は長方形・0-indexed。'.' のマスを上下左右に移動。
+// starts の有効な '.' だけから探索。重複・無効始点は無視。O(HW+|starts|)。
+vector<vector<int>> dist_grid_bfs(const vector<string>& grid,
+                                  const vector<pair<int,int>>& starts) {
+    int H = (int)grid.size();
+    int W = H == 0 ? 0 : (int)grid[0].size();
+    vector<vector<int>> dist(H, vector<int>(W, -1));
+    queue<pair<int,int>> Q;
+    auto inside = [&](int r, int c) {
+        return 0 <= r && r < H && 0 <= c && c < W;
+    };
+    for (auto [r,c] : starts) {
+        if (!inside(r,c) || grid[r][c] != '.' || dist[r][c] != -1) continue;
+        dist[r][c] = 0;
+        Q.push({r,c});
+    }
+    const int dr[] = {-1,1,0,0}, dc[] = {0,0,-1,1};
+    while (!Q.empty()) {
+        auto [r,c] = Q.front(); Q.pop();
+        for (int k = 0; k < 4; ++k) {
+            int nr = r + dr[k], nc = c + dc[k];
+            if (!inside(nr,nc) || grid[nr][nc] != '.' || dist[nr][nc] != -1) continue;
+            dist[nr][nc] = dist[r][c] + 1;
+            Q.push({nr,nc});
+        }
+    }
+    return dist;
+}
+
 int main() {
     // int N; cin >> N;
 

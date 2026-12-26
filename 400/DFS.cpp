@@ -1,6 +1,7 @@
 // Source: https://github.com/Lerham/ImL-competitive-programming-library/blob/39ddc0957ddf60ecc625564c55c1d7e568b1a8d7/400/DFS.cpp
 int N, M;
 vector<bool> visited(200009);
+vector<int> dfs_depth(200009);  // 0 は未訪問、2引数版が深度を保存
 vector<vector<int>> G(200009);  // 隣接リスト
 
 // DFS
@@ -24,9 +25,12 @@ void dfs(int pos, vector<vector<int>>& G,
     //==================================
 }
 
-// 探索順番の数を付与するDFS
+// DFS木の深さを保存するDFS。初期値 i >= 1（通常1）。
+// 訪問判定は従来の visited、深度は dfs_depth から取得する。
+// 再探索前には visited と dfs_depth の両方を初期化する。
 void dfs(int pos, int i) {  // 今いるpos(i番)から深さ優先探索を行う
-    visited[pos] = i;       // 1以上の数 => 着色
+    visited[pos] = true;    // 従来のbool着色を維持
+    dfs_depth[pos] = i;
     int x = G[pos].size();
     for (int j = 0; j < x; j++) {
         int nex = G[pos][j];  // 現在位置に隣接するやつを順に見る.
