@@ -1,4 +1,4 @@
-// Source: https://github.com/Lerham/ImL-competitive-programming-library/blob/39ddc0957ddf60ecc625564c55c1d7e568b1a8d7/300/binary_search.cpp
+// Source: https://github.com/Lerham/ImL-competitive-programming-library/blob/4a7aab829b765af3cbedd3fbbf64571e626c503f/300/binary_search.cpp
 // めぐる式二分探索。ng 側は false、ok 側は true の番兵。
 // ng から ok への方向に条件が false → true と単調に変化することが前提。
 // 番兵そのものに pred を呼ばない。内部に true がなければ初期 ok を返す。
