@@ -1,0 +1,21 @@
+name: Check Source links
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: source-links-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Test checker
+        run: python3 -m unittest discover -s scripts -p 'test_source_links.py'
+      - name: Check all C++ Source links
+        run: python3 scripts/check_source_links.py

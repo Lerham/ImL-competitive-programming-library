@@ -1,4 +1,4 @@
-// Source: https://github.com/Lerham/ImL-competitive-programming-library/blob/bfa1b1119a3d3a44450855dbcb9c7ba08e256d15/400/Dijkstra.cpp
+// Source: https://github.com/Lerham/ImL-competitive-programming-library/blob/747d1c493596c68c96ae1272f6f60d3efaad3a10/400/Dijkstra.cpp
 
 #include <bits/stdc++.h>
 #include <set>
