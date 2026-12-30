@@ -1,3 +1,4 @@
+// Source: https://github.com/Lerham/ImL-competitive-programming-library/blob/720ee82f43be87cf1b7d457e4f7609bdb3429c13/400/Graph/FunctionalGraph/orbit.cpp
 // 関数グラフ（固定始点・0-indexed）の軌道、前置部、周期。
 // f[v] は v の唯一の行き先。全要素・始点 s は 0..N-1、N>=1。
 // make_orbit: O(N) 時間・空間、kth: O(1) 時間。
